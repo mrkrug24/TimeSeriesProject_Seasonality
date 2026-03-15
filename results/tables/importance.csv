@@ -1,0 +1,124 @@
+feature,importance,model,feature_set
+unique_id,17.785665516954726,Лаги,lags_only
+lag_1,10.113882034728196,Лаги,lags_only
+horizon,9.537948749285334,Лаги,lags_only
+lag_11,7.165099015778642,Лаги,lags_only
+lag_3,6.849551968128317,Лаги,lags_only
+lag_6,6.526748565643072,Лаги,lags_only
+lag_2,6.422603219520442,Лаги,lags_only
+lag_5,6.2981053820742,Лаги,lags_only
+lag_9,6.213813772370984,Лаги,lags_only
+lag_7,6.048080807646626,Лаги,lags_only
+lag_4,5.918531785818297,Лаги,lags_only
+lag_10,5.7227412190833284,Лаги,lags_only
+lag_8,5.397227962968174,Лаги,lags_only
+unique_id,16.429262298275006,Лаги + сезонные лаги,lags_seasonal
+horizon,9.781927999144228,Лаги + сезонные лаги,lags_seasonal
+lag_1,9.705147166178081,Лаги + сезонные лаги,lags_seasonal
+lag_5,6.479318690685902,Лаги + сезонные лаги,lags_seasonal
+lag_9,6.440143820415778,Лаги + сезонные лаги,lags_seasonal
+lag_6,6.33213154473256,Лаги + сезонные лаги,lags_seasonal
+lag_3,6.276024017145833,Лаги + сезонные лаги,lags_seasonal
+lag_2,6.190946481581275,Лаги + сезонные лаги,lags_seasonal
+lag_4,6.004053622314097,Лаги + сезонные лаги,lags_seasonal
+lag_7,5.504616770381332,Лаги + сезонные лаги,lags_seasonal
+lag_11,5.134698083781182,Лаги + сезонные лаги,lags_seasonal
+lag_10,4.937130144854371,Лаги + сезонные лаги,lags_seasonal
+lag_8,4.811116244646624,Лаги + сезонные лаги,lags_seasonal
+lag_12,3.176796495833574,Лаги + сезонные лаги,lags_seasonal
+lag_24,2.7966866200303104,Лаги + сезонные лаги,lags_seasonal
+unique_id,32.867130327407764,Лаги + календарь,lags_calendar
+month,13.200674206178007,Лаги + календарь,lags_calendar
+lag_1,7.087517778333817,Лаги + календарь,lags_calendar
+quarter,5.7759411056313725,Лаги + календарь,lags_calendar
+lag_2,4.780581355460377,Лаги + календарь,lags_calendar
+lag_3,4.374710686676359,Лаги + календарь,lags_calendar
+lag_4,4.138779557901707,Лаги + календарь,lags_calendar
+lag_8,3.878696941657936,Лаги + календарь,lags_calendar
+lag_6,3.824991426295322,Лаги + календарь,lags_calendar
+lag_9,3.762581650090905,Лаги + календарь,lags_calendar
+lag_11,3.758638328001072,Лаги + календарь,lags_calendar
+lag_7,3.672122217778125,Лаги + календарь,lags_calendar
+lag_5,3.6152623242439144,Лаги + календарь,lags_calendar
+lag_10,3.4026219935945767,Лаги + календарь,lags_calendar
+horizon,1.8597501007485562,Лаги + календарь,lags_calendar
+unique_id,21.367342424313374,Лаги + Fourier,lags_fourier
+fourier_cos_1,14.85906677968058,Лаги + Fourier,lags_fourier
+lag_1,6.896138375078065,Лаги + Fourier,lags_fourier
+lag_2,4.433486615685627,Лаги + Fourier,lags_fourier
+lag_3,4.149058502514003,Лаги + Fourier,lags_fourier
+fourier_sin_3,4.13962731348511,Лаги + Fourier,lags_fourier
+lag_7,4.037297793709271,Лаги + Fourier,lags_fourier
+lag_4,3.8640650509305696,Лаги + Fourier,lags_fourier
+lag_6,3.728066215879038,Лаги + Fourier,lags_fourier
+lag_9,3.6637236977358576,Лаги + Fourier,lags_fourier
+lag_10,3.645463985999521,Лаги + Fourier,lags_fourier
+lag_11,3.6442562269016956,Лаги + Fourier,lags_fourier
+fourier_cos_3,3.614851160370458,Лаги + Fourier,lags_fourier
+fourier_sin_1,3.560188467715406,Лаги + Fourier,lags_fourier
+lag_8,3.528205130604171,Лаги + Fourier,lags_fourier
+lag_5,3.5123799398561673,Лаги + Fourier,lags_fourier
+horizon,3.1996101948318345,Лаги + Fourier,lags_fourier
+fourier_sin_2,3.1814633461454362,Лаги + Fourier,lags_fourier
+fourier_cos_2,0.975708778563792,Лаги + Fourier,lags_fourier
+unique_id,34.47476649483966,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+month,15.700519169036049,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_1,7.38870912986485,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+quarter,5.511720150375042,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_2,4.45293831387188,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_8,3.915155751203834,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_3,3.836481766580054,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_6,3.55282358043679,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_5,3.546725724224225,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_9,3.497833936321575,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_4,3.472585287604876,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_10,3.213389546595295,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_7,3.1274189200280356,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_11,2.7514298373374144,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+horizon,0.7860541778858342,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_12,0.7714482137946311,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+lag_24,0.0,Лаги + сезонные лаги + календарь,lags_seasonal_calendar
+unique_id,20.707260101293627,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_cos_1,13.946796559072943,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_1,6.5077909800809595,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_2,4.321160689970427,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_3,4.243349031021305,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_sin_3,4.142321414967442,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_sin_1,3.847432259195126,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_9,3.8324724340573226,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_8,3.6981704016582113,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_4,3.683647338447433,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_7,3.6006560008494057,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+horizon,3.5915569137760186,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_cos_3,3.478246345461368,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_5,3.4002492027155613,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_6,3.3781953448755297,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_11,3.077789758199022,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_10,3.0624980826765285,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_sin_2,2.890074015514702,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_24,1.6959426761373586,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+lag_12,1.6317715317192585,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+fourier_cos_2,1.262618918310407,Лаги + сезонные лаги + Fourier,lags_seasonal_fourier
+unique_id,31.592625597117426,Лаги + сезонные лаги + календарь + Fourier,lags_all
+month,11.671662120557176,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_1,6.7555574132815925,Лаги + сезонные лаги + календарь + Fourier,lags_all
+quarter,4.782937985738028,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_3,4.064551678252128,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_2,3.619907555193558,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_8,3.5045366242761435,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_6,3.3650889976834866,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_9,3.354706695780806,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_4,3.2206239611508645,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_7,3.1115727150606345,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_5,3.0083330668137496,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_10,2.959542572785118,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_11,2.4324844169214415,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_cos_1,2.27487014223467,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_cos_3,2.113707282106465,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_sin_3,1.7631095489034168,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_sin_2,1.5492110663470748,Лаги + сезонные лаги + календарь + Fourier,lags_all
+horizon,1.5450115949654395,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_12,1.0376003993334946,Лаги + сезонные лаги + календарь + Fourier,lags_all
+lag_24,0.9747878947771191,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_sin_1,0.7289774825931994,Лаги + сезонные лаги + календарь + Fourier,lags_all
+fourier_cos_2,0.568593188127007,Лаги + сезонные лаги + календарь + Fourier,lags_all
